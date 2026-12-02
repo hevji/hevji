@@ -1,3 +1,4 @@
+```asm
 section .data
 s db "hi im hevji",10
 l equ $-s
@@ -13,3 +14,4 @@ syscall
 mov rax,60
 mov rdi,0
 syscall
+```
